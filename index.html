@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Calculadora</title>
+    <!--css-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="calculadora">
+        <h1>Calculadora</h1>
+        <div id="pantalla">0</div>
+        <div class="botones">
+            <button class="numero" onclick="agregar('7')">7</button>
+            <button class="numero" onclick="agregar('8')">8</button>
+            <button class="numero" onclick="agregar('9')">9</button>
+            <button class="operacion" onclick="operacion('/')">/</button>
+            
+            <button class="numero" onclick="agregar('4')">4</button>
+            <button class="numero" onclick="agregar('5')">5</button>
+            <button class="numero" onclick="agregar('6')">6</button>
+            <button class="operacion" onclick="operacion('*')">*</button>
+            
+            <button class="numero" onclick="agregar('1')">1</button>
+            <button class="numero" onclick="agregar('2')">2</button>
+            <button class="numero" onclick="agregar('3')">3</button>
+            <button class="operacion" onclick="operacion('-')">-</button>
+            
+            <button class="limpiar" onclick="limpiar()">C</button>
+            <button class="numero" onclick="agregar('0')">0</button>
+            <button class="operacion" onclick="operacion('+')">+</button>
+            <button class="igual" onclick="resultado()">=</button>
+        </div>
+    </div>
+<!--Javascript-->
+ <script src="./script.js"></script>
+</body>
+</html>

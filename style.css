@@ -1,0 +1,88 @@
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    #calculadora {
+        background-color: #333;
+        padding: 20px;
+        border-radius: 10px;
+        width: 280px;
+    }
+
+    h1 {
+        text-align: center;
+        color: white;
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    #pantalla {
+        background-color: #fff;
+        border: 2px solid #666;
+        padding: 15px;
+        font-size: 24px;
+        text-align: right;
+        margin-bottom: 15px;
+        border-radius: 5px;
+        min-height: 40px;
+    }
+
+    .botones {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    button {
+        padding: 20px;
+        font-size: 18px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .numero {
+        background-color: #f9f9f9;
+        color: #333;
+    }
+
+    .numero:hover {
+        background-color: #e0e0e0;
+    }
+
+    .operacion {
+        background-color: #e651cd;
+        color: white;
+    }
+
+    .operacion:hover {
+        background-color: #e08600;
+    }
+
+    .igual {
+        background-color: #4caf50;
+        color: white;
+        grid-column: span 2;
+    }
+
+    .igual:hover {
+        background-color: #45a049;
+    }
+
+    .limpiar {
+        background-color: #36f4b5;
+        color: white;
+        grid-column: span 2;
+    }
+
+    .limpiar:hover {
+        background-color: #0bdaa6;
+    }
